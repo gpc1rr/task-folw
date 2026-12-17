@@ -1,25 +1,55 @@
 # TaskFlow Pro ✅
 
-مدير مهام شخصي بحسابات مستخدمين: كل مستخدم يسجّل ويضيف مهامه ويتابع إنجازها، مع لوحة إحصائيات ووضع ليلي ودعم العربي والإنجليزي.
+**[English](#english) · [العربية](#arabic)**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 
-## ✨ المميزات
+<a name="english"></a>
+## 🇬🇧 English
 
-- **تسجيل ودخول** بكلمات مرور مشفّرة (`password_hash` / `password_verify`)
+A personal task manager with user accounts: each user signs up, adds tasks and tracks their progress, with a stats dashboard, dark mode and an Arabic/English interface.
+
+### ✨ Features
+- **Sign up & login** with hashed passwords (`password_hash` / `password_verify`)
+- **Dashboard** showing completed and pending task counts
+- **Task management:** add, toggle between Pending/Completed, and delete
+- **Data isolation:** each user only sees their own tasks
+- **SQL injection protection** using prepared statements
+- **Settings:** change username, password and language
+- **Dark mode** and **bilingual UI** (Arabic / English)
+
+### 🚀 Run locally
+1. Install [XAMPP](https://www.apachefriends.org/) and start Apache and MySQL.
+2. Copy the `taskflow` folder into `htdocs`.
+3. Create a database named `taskflow_db` in phpMyAdmin and run the SQL below. Update `db.php` if needed.
+4. Open `http://localhost/taskflow/register.php` and create an account.
+
+<a name="arabic"></a>
+## 🇸🇦 العربية
+
+مدير مهام شخصي بحسابات مستخدمين: كل مستخدم يسجّل ويضيف مهامه ويتابع إنجازها، مع لوحة إحصائيات ووضع ليلي ودعم العربي والإنجليزي.
+
+### ✨ المميزات
+- **تسجيل ودخول** بكلمات مرور مشفّرة
 - **لوحة تحكم** فيها عدد المهام المنجزة والمعلقة
 - **إدارة المهام:** إضافة، وتبديل الحالة بين معلّقة ومكتملة، وحذف
 - **عزل البيانات:** كل مستخدم يشوف مهامه فقط
 - **حماية من SQL Injection** باستخدام Prepared Statements
 - **الإعدادات:** تغيير اسم المستخدم وكلمة المرور واللغة
-- **وضع ليلي** و**واجهة بلغتين** (العربية / English)
+- **وضع ليلي** و**واجهة بلغتين**
 
-## 🗄️ قاعدة البيانات
+### 🚀 التشغيل
+1. ثبّت [XAMPP](https://www.apachefriends.org/) وشغّل Apache و MySQL.
+2. انسخ مجلد `taskflow` إلى `htdocs`.
+3. أنشئ قاعدة باسم `taskflow_db` من phpMyAdmin ونفّذ الأوامر تحت، وعدّل `db.php` إذا لزم.
+4. افتح `http://localhost/taskflow/register.php` وسجّل حساباً.
 
-أنشئ قاعدة باسم `taskflow_db` ونفّذ:
+---
+
+## 🗄️ Database · قاعدة البيانات
 
 ```sql
 CREATE TABLE users (
@@ -38,22 +68,15 @@ CREATE TABLE tasks (
 );
 ```
 
-## 🚀 التشغيل
+## 📁 Files · الملفات
 
-1. ثبّت [XAMPP](https://www.apachefriends.org/) وشغّل Apache و MySQL.
-2. انسخ مجلد `taskflow` إلى `htdocs`.
-3. أنشئ قاعدة البيانات من phpMyAdmin بالأوامر أعلاه، وعدّل بيانات الاتصال في `db.php` إذا لزم.
-4. افتح `http://localhost/taskflow/register.php` وسجّل حساباً.
-
-## 📁 الملفات
-
-| الملف | الوظيفة |
+| File · الملف | Purpose · الوظيفة |
 |---|---|
-| `register.php` / `login.php` / `logout.php` | الحسابات والجلسات |
-| `index.php` | لوحة التحكم والإحصائيات |
-| `tasks.php` | قائمة المهام وإدارتها |
-| `settings.php` / `change_lang.php` | الإعدادات واللغة |
-| `db.php` | الاتصال بقاعدة البيانات |
+| `register.php` / `login.php` / `logout.php` | Accounts & sessions · الحسابات والجلسات |
+| `index.php` | Dashboard & stats · لوحة التحكم |
+| `tasks.php` | Task list · قائمة المهام |
+| `settings.php` / `change_lang.php` | Settings & language · الإعدادات واللغة |
+| `db.php` | Database connection · الاتصال بقاعدة البيانات |
 
 ---
-تطوير **رغد بندر** · [GitHub](https://github.com/gpc1rr)
+Developed by **Raghad Bandar** · تطوير **رغد بندر** · [GitHub](https://github.com/gpc1rr)
